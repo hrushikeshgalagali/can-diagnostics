@@ -1,5 +1,7 @@
 # CAN Diagnostics Workbench
 
+[![Verification](https://github.com/hrushikeshgalagali/can-diagnostics/actions/workflows/ci.yml/badge.svg)](https://github.com/hrushikeshgalagali/can-diagnostics/actions/workflows/ci.yml)
+
 Decode an illustrative battery CAN protocol and monitor timestamp gaps, fault flags and operating limits.
 
 **Provenance:** New AI-assisted portfolio implementation inspired by Hrushikesh’s earlier project experience; not the original hardware or coursework source.
@@ -22,4 +24,4 @@ See [interview guide](docs/INTERVIEW.md). No claim of hardware deployment or per
 MIT for this new implementation. See LICENSE.
 
 ## Verification
-See TEST_RESULTS.txt for local run. CI configuration is prepared but has not been run on GitHub.
+See TEST_RESULTS.txt for local run. The GitHub Actions verification workflow passed on the initial published implementation.

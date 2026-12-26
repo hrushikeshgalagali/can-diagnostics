@@ -1,0 +1,71 @@
+{
+  "provenance": "deterministic synthetic capture; not real bus measurements",
+  "counts": {
+    "384": 24,
+    "385": 7
+  },
+  "alerts": [
+    [
+      1900,
+      "BMS gap"
+    ],
+    [
+      2200,
+      "battery limit"
+    ],
+    [
+      2300,
+      "battery limit"
+    ],
+    [
+      2400,
+      "battery limit"
+    ],
+    [
+      2500,
+      "battery limit"
+    ],
+    [
+      2500,
+      "fault flags"
+    ],
+    [
+      2600,
+      "battery limit"
+    ],
+    [
+      2700,
+      "battery limit"
+    ],
+    [
+      2800,
+      "battery limit"
+    ],
+    [
+      2900,
+      "battery limit"
+    ],
+    [
+      3000,
+      "battery limit"
+    ],
+    [
+      3000,
+      "fault flags"
+    ]
+  ],
+  "intervals": {
+    "0x180": {
+      "frames": 24,
+      "interval_min_ms": 100,
+      "interval_mean_ms": 130.43478260869566,
+      "interval_max_ms": 800
+    },
+    "0x181": {
+      "frames": 7,
+      "interval_min_ms": 500,
+      "interval_mean_ms": 500.0,
+      "interval_max_ms": 500
+    }
+  }
+}

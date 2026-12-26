@@ -1,0 +1,21 @@
+VERSION ""
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+BS_:
+BU_: BMS Monitor
+
+BO_ 384 BatteryStatus: 6 BMS
+ SG_ Voltage : 7|16@0+ (0.001,0) [0|65.535] "V" Monitor
+ SG_ Current : 23|16@0- (0.001,0) [-32.768|32.767] "A" Monitor
+ SG_ Temperature : 39|16@0- (0.1,0) [-3276.8|3276.7] "degC" Monitor
+
+BO_ 385 FaultStatus: 2 BMS
+ SG_ Overvoltage : 8|1@1+ (1,0) [0|1] "" Monitor
+ SG_ Overtemperature : 9|1@1+ (1,0) [0|1] "" Monitor
+ SG_ Comms : 10|1@1+ (1,0) [0|1] "" Monitor
+
+CM_ "Illustrative educational signal map; not an OEM DBC.";

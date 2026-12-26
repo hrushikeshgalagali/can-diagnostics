@@ -1,0 +1,2 @@
+cantools>=40,<42
+matplotlib>=3.8,<4

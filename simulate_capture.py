@@ -6,7 +6,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from can import Frame,Monitor,decode
+from can_diagnostics import Frame,Monitor,decode
 
 def main(outdir="evidence"):
     out=Path(outdir);out.mkdir(parents=True,exist_ok=True)

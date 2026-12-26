@@ -1,5 +1,5 @@
 import unittest
-from can import *
+from can_diagnostics import *
 class Tests(unittest.TestCase):
     def test_decode(self):
         self.assertEqual(decode(Frame(0,0x180,bytes.fromhex("2ee0fc1800fa")))["current_A"],-1)

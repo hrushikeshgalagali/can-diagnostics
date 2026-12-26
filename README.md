@@ -11,12 +11,12 @@ CSV / candump / passive SocketCAN → parsed frame → typed signal decode → s
 
 ## Run and test
 ```sh
-python can.py example.csv
+python can_diagnostics.py example.csv
 python -m unittest -v
 python -m pip install -r requirements-dev.txt
 python simulate_capture.py
 # Optional offline candump log:
-python can.py capture.log --format candump
+python can_diagnostics.py capture.log --format candump
 ```
 
 ## Scope and limitations
@@ -28,7 +28,7 @@ See [interview guide](docs/INTERVIEW.md). No claim of hardware deployment or per
 MIT for this new implementation. See LICENSE.
 
 ## Verification
-See TEST_RESULTS.txt for local run. The initial workflow passed. Extended local run: 14 tests passed and optional cantools parity skipped because the local dependency is absent; installed and executed by the expanded CI workflow.
+See TEST_RESULTS.txt for local run. The initial workflow passed. The extended module was renamed to avoid shadowing python-can, after the first optional DBC parity test exposed that conflict. Extended local run: 14 tests passed and optional cantools parity skipped because the local dependency is absent; installed and executed by the expanded CI workflow.
 
 ## Simulated diagnostic evidence
 31 generated frames, 12 alerts, maximum battery-message interval 800 ms. These are deliberately injected synthetic conditions, not measurements.

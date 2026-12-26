@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from can import Frame, Monitor, CAN_FRAME, decode, parse_candump, read_candump, read_csv, unpack_socketcan
+from can_diagnostics import Frame, Monitor, CAN_FRAME, decode, parse_candump, read_candump, read_csv, unpack_socketcan
 
 class Extended(unittest.TestCase):
     def test_candump_precision(self):

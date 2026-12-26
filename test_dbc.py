@@ -1,7 +1,7 @@
 import importlib.util
 import unittest
 import struct
-from can import Frame,decode
+from can_diagnostics import Frame,decode
 
 @unittest.skipUnless(importlib.util.find_spec("cantools"), "optional cantools dependency absent")
 class DbcParity(unittest.TestCase):

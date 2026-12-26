@@ -161,7 +161,4 @@ if __name__ == "__main__":
     sources={"csv":read_csv,"candump":read_candump,"socketcan":lambda x:read_socketcan(x,args.count)}
     m=Monitor(args.timeout_ms)
     for f in sources[args.format](args.capture):m.ingest(f)
-    if args.format=="socketcan" and m.last is not None:
-        # Inactive capture may have timed out; no fabricated frame timestamp.
-        pass
     print(json.dumps({"counts":dict(m.counts),"alerts":m.alerts,"intervals":m.interval_stats()},indent=2))
